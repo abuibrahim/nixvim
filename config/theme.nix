@@ -1,5 +1,6 @@
 {
-  # neorex puts its colorscheme on 'runtimepath' itself
-  colorscheme = "neorex";
+  extraConfigLua = ''
+    if vim.g.neorex then vim.cmd.colorscheme("neorex") end
+  '';
   opts.termguicolors = true;
 }
