@@ -26,10 +26,10 @@ in
       enabled = true;
       preset.keys.__raw = ''
         {
-          { icon = " ", key = "f", desc = "Find File", action = ":lua require('neorex.pick').files()" },
+          { icon = " ", key = "f", desc = "Find File", action = ":lua Snacks.picker.files()" },
           { icon = " ", key = "n", desc = "New File", action = ":ene | startinsert" },
-          { icon = " ", key = "g", desc = "Find Text", action = ":lua require('neorex.pick').grep()" },
-          { icon = " ", key = "r", desc = "Recent Files", action = ":lua require('neorex.pick').recent()" },
+          { icon = " ", key = "g", desc = "Find Text", action = ":lua Snacks.picker.grep()" },
+          { icon = " ", key = "r", desc = "Recent Files", action = ":lua Snacks.picker.recent()" },
           { icon = " ", key = "s", desc = "Restore Session", action = ":lua require('persistence').load()" },
           { icon = " ", key = "q", desc = "Quit", action = ":qa" },
         }
